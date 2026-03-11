@@ -6,30 +6,48 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Halaman belajar html koda 7" />
     <title>Koda Batch 7</title>
+    <style>
+      strong {
+        font-size: 40px;
+      }
+      .underlined {
+        text-decoration: underline;
+      }
+      #mk-1 {
+        background-color: antiquewhite;
+      }
+    </style>
+    <link rel="stylesheet" href="../styles/server.css" />
   </head>
-  <body bgcolor="#6696e3">
-    <font size="40"><b>Lorem ipsum dolor sit amet.</b></font>
-    <i>Lorem ipsum dolor sit amet.</i>
-    <u>Lorem ipsum dolor sit amet.</u>
+  <body style="background-color: #67f37c">
+    <strong>Lorem ipsum dolor sit amet.</strong>
+    <em>Lorem ipsum dolor sit amet.</em>
+    <span class="underlined">Lorem ipsum dolor sit amet.</span>
     <br />
-    <mark>Lorem ipsum dolor sit amet.</mark>
-    <div>
-      <ul>
+    <mark id="mk-1">Lorem ipsum dolor sit amet.</mark>
+    <section>
+      <ul class="list">
         <li>html</li>
         <li>css</li>
         <li>js</li>
       </ul>
-      <ul>
+      <ul class="list">
         <li>html</li>
         <li>css</li>
         <li>js</li>
       </ul>
-    </div>
+    </section>
     <div>
       <button>btn 1</button>
       <button>btn 2</button>
       <button>btn 3</button>
     </div>
-    <img src="../assets/gambar.jpeg" alt="ini gambar" width="150" height="150">
+    <div>
+      <img src="../assets/gambar.jpeg" alt="ini gambar" width="150" height="150" />
+    </div>
+    <div class="content">
+      <p id="content-text">Konten</p>
+      <p id="content-text-2">Konten 2</p>
+    </div><div class="inline-div"></div>
   </body>
 </html>

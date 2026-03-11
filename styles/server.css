@@ -1,0 +1,46 @@
+.list {
+  list-style: none;
+}
+
+.content {
+  border-width: 2px;
+  border-color: black;
+  border-style: solid;
+  padding: 10px;
+  height: 100px;
+  width: 100px;
+  box-sizing: border-box;
+  overflow: scroll;
+  display: inline-block;
+}
+
+#content-text,
+#content-text-2 {
+  margin: 0;
+}
+
+#content-text-2 {
+  background-color: burlywood;
+  width: 400px;
+}
+
+img {
+  margin-bottom: 10px;
+}
+body {
+  padding-inline: 30px;
+}
+
+.inline-div {
+  height: 100px;
+  border-width: 2px;
+  border-color: red;
+  border-style: solid;
+  display: inline-block;
+  box-sizing: border-box;
+  width: 100px;
+}
+
+.content {
+  margin-right: 0px;
+}

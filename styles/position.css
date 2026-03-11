@@ -1,0 +1,149 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  font-size: 16px;
+  --primary: rgb(128, 0, 0);
+  --secondary: pink;
+  --border-primary: 2px solid var(--primary);
+}
+
+header {
+  /* height: 100px; */
+  background-color: var(--secondary);
+  padding: 10px;
+}
+
+main {
+  height: 200vh;
+  /* vh: viewport heigth */
+  background-color: antiquewhite;
+  padding: 5px 10px;
+}
+
+.container {
+  border: var(--border-primary);
+  padding: 10px;
+  height: 100vh;
+  /* margin-top: 130px; */
+  z-index: 1;
+}
+
+.box {
+  height: 50px;
+  width: 75px;
+  border: var(--border-primary);
+  background-color: beige;
+  padding: 3px;
+  margin: 3px;
+}
+
+.relative {
+  position: relative;
+  top: -10px;
+  right: -10px;
+  /* z-index: -1; */
+}
+
+.absolute {
+  position: absolute;
+  top: 0px;
+  right: 25%;
+  bottom: 0px;
+  left: 50%;
+  margin: 0;
+  height: auto;
+  width: auto;
+}
+
+.fixed {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  transition: transform 1s ease-in-out;
+}
+
+.sticky {
+  position: sticky;
+  top: 10px;
+  bottom: 10px;
+}
+
+.relative:hover {
+  background-color: var(--primary);
+  color: whitesmoke;
+}
+
+.sticky:active {
+  background-color: var(--primary);
+  color: whitesmoke;
+}
+
+input[type="text"]:focus {
+  background-color: aquamarine;
+}
+
+.fixed:hover {
+  transform: translateX(-50%);
+  animation: rotation 3s infinite linear;
+  transition: transform 1s ease-in-out;
+}
+
+@keyframes rotation {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+p::first-line {
+  font-weight: bold;
+  color: brown;
+}
+
+p::first-letter {
+  font-size: 4rem;
+  font-family: "My Soul", "Arial Narrow", Arial, sans-serif;
+}
+.stack {
+  position: relative;
+  /* z-index: 1; */
+}
+.stack::before {
+  content: "";
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  /* border: 2px solid darkgray; */
+  background-color: brown;
+  top: -5px;
+  left: -5px;
+  z-index: -2;
+}
+.stack::after {
+  content: "";
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  /* border: 2px solid darkgray; */
+  background-color: blanchedalmond;
+  /* right: -10px;
+  bottom: -10px; */
+  top: -3px;
+  left: -3px;
+  z-index: -1;
+}
+
+article[data-active="true"] {
+  color: white;
+}
+
+article:nth-child(3n) {
+  border-color: yellow;
+}
