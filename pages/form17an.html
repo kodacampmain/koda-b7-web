@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formulir Lomba 17an</title>
+  </head>
+  <body>
+    <h1>Formulir Pendaftaran Lomba 17-an</h1>
+    <form>
+      <div>
+        <label for="nama"><b>Nama Lengkap</b></label>
+        <input type="text" name="nama" id="nama" />
+      </div>
+      <div>
+        <label><b>Jenis Kelamin</b></label>
+        <input type="radio" name="gender" id="L" /><label for="L">Laki-laki</label>
+        <input type="radio" name="gender" id="P" /><label for="P">Perempuan</label>
+      </div>
+      <div>
+        <label for="lahir"><b>Tanggal Lahir</b></label>
+        <input type="date" name="tl" id="lahir" />
+      </div>
+      <div>
+        <label for="kec"><b>Kecamatan</b></label>
+        <select name="kecamatan" id="kec">
+          <option value="false" disabled selected>Pilih Kecamatan</option>
+          <option value="gn-putri">Gn. Putri</option>
+          <option value="cileungsi">Cileungsi</option>
+          <option value="cibubur">Cibubur</option>
+        </select>
+      </div>
+      <div>
+        <label><b>Pilihan Lomba</b></label>
+        <br />
+        <input type="checkbox" name="lomba" id="tarik" /><label for="tarik">Tarik Tambang</label>
+        <input type="checkbox" name="lomba" id="estafet" /><label for="estafet">Lari Estafet</label>
+        <input type="checkbox" name="lomba" id="gobak-sodor" /><label for="gobak-sodor">Gobak Sodor</label>
+        <input type="checkbox" name="lomba" id="tartil" /><label for="tartil">Tartil</label>
+        <input type="checkbox" name="lomba" id="ceramah" /><label for="ceramah">Ceramah</label>
+      </div>
+      <div>
+        <label for="notes"><b>Catatan</b></label>
+        <br />
+        <textarea name="notes" id="notes" placeholder="Masukkan catatan disini..." cols="10" rows="10"></textarea>
+      </div>
+      <button type="submit">Submit</button>
+    </form>
+  </body>
+</html>
