@@ -1,0 +1,88 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+header {
+  padding: 15px;
+  background-color: antiquewhite;
+  height: 70px;
+}
+
+main {
+  padding: 15px;
+  background-color: azure;
+  min-height: calc(100vh - 70px);
+}
+
+ul {
+  li {
+    &:nth-child(2n + 1) {
+      /* ul li:nth-child(2n+1) a */
+      a {
+        color: darkorange;
+      }
+    }
+    /* ul li a */
+    a {
+      color: green;
+      &:visited {
+        color: red;
+      }
+      &[href="https://www.kodacademy.id/"] {
+        /* ul li a:[href="https://www.kodacademy.id/"]:visited */
+        &:visited {
+          color: goldenrod;
+        }
+      }
+    }
+  }
+}
+
+@media screen and (min-width: 640px) {
+  * {
+    color: rgb(78, 78, 78);
+    font-size: 18px;
+  }
+
+  :root {
+    --header-height: 30px;
+  }
+
+  header,
+  main.container {
+    padding: 5px;
+  }
+
+  header {
+    height: var(--header-height);
+  }
+  main.container {
+    min-height: calc(100vh-var(--header-height));
+  }
+}
+
+@media screen and (min-width: 768px) {
+  * {
+    color: black;
+    font-size: 16px;
+  }
+
+  :root {
+    --header-height: 40px;
+  }
+
+  header,
+  main.container {
+    padding: 10px;
+  }
+
+  header {
+    height: var(--header-height);
+  }
+  main.container {
+    min-height: calc(100vh-var(--header-height));
+  }
+}
