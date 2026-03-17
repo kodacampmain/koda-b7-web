@@ -7,16 +7,21 @@
     <link rel="stylesheet" href="./styles/index.css" />
     <!-- <link rel="stylesheet" media="screen and (min-width: 640px)" href="./styles/640_index.css" />
     <link rel="stylesheet" media="screen and (min-width: 768px)" href="./styles/768_index.css" /> -->
+    <script src="./js/index.js" defer></script>
   </head>
   <body>
     <header>
-      <h1>Selamat Datang di Web</h1>
+      <h1 id="title">Selamat Datang <span>di</span> Web</h1>
     </header>
     <main class="container">
-      <p>Halaman yang bisa dikunjungi:</p>
+      <form>
+        <input type="text" />
+      </form>
+      <p class="text">Silahkan berkunjung ke halaman lain</p>
+      <p class="text">Halaman yang bisa dikunjungi:</p>
       <ul>
         <li><a href="./pages/server.html">server.html</a></li>
-        <li><a href="./pages/score.html">tabel nilai</a></li>
+        <li class="first"><a href="./pages/score.html">tabel nilai</a></li>
         <li><a href="./pages/form17an.html">daftar 17an</a></li>
         <li><a href="https://www.kodacademy.id/" target="_blank">koda</a></li>
         <li><a href="https://jsonplaceholder.typicode.com/" target="_blank">user</a></li>
