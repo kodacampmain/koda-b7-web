@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Grid</title>
     <link rel="stylesheet" href="../styles/grid.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.5.1/dist/chart.umd.min.js"></script>
+    <script src="../js/grid.js" defer></script>
   </head>
   <body>
     <header>
@@ -28,6 +30,19 @@
         <div>content side</div>
         <div>content main</div>
         <div>footer</div>
+      </section>
+      <section>
+        <form id="data-select">
+          <select name="data">
+            <option value="" selected disabled>Choose Dataset</option>
+            <option value="daily">daily</option>
+            <option value="monthly">monthly</option>
+            <option value="yearly">yearly</option>
+          </select>
+        </form>
+        <section>
+          <canvas id="acquisitions"></canvas>
+        </section>
       </section>
     </main>
   </body>

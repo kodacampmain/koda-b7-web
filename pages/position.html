@@ -8,6 +8,8 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=My+Soul&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="../styles/position.css" />
+    <script src="https://unpkg.com/axios@1.13.2/dist/axios.min.js"></script>
+    <script src="../js/position.js" defer type="module"></script>
   </head>
   <body>
     <header>
@@ -15,8 +17,9 @@
     </header>
     <main>
       <form>
-        <input type="text" />
-        <input type="number" />
+        <input type="text" placeholder="input title" name="title" />
+        <input type="text" placeholder="input body" name="body" />
+        <button type="submit">Go</button>
       </form>
       <div>
         <p>
